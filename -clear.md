@@ -1,0 +1,1 @@
+`/alias add clear script CHAT_SYSTEM.primaryContainer.currentBuffer:Clear()`
