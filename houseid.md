@@ -1,5 +1,3 @@
-# /houseid
-
 This alias will display a list of every player home currently in-game in the format `ID: NAME (ZONE)`
 
 ```
