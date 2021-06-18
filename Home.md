@@ -15,3 +15,5 @@ Please note that this is a work in progress and may be incomplete.
 - [[/markcompanion|markcompanion]], [[/unmarkcompanion|markcompanion]] - Make your companions more visible by adding a floating indicator above them.
 - [[/markleader|markleader]], [[/unmarkleader|markleader]] - Make your group leader more visible by adding a floating indicator above them.
 - [[/myrank|myrank]], [[/mytier|mytier]] - Display your current AvA rank and rewards progress.
+- [[/xpgain|xpgain]], [[/unxpgain|xpgain]] - Log EVENT_EXPERIENCE_GAIN to the chat window.
+- [[/xpupdate|xpupdate]], [[/unxpupdate|xpupdate]] - Log EVENT_EXPERIENCE_UPDATE to the chat window.
